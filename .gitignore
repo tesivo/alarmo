@@ -1,1 +1,11 @@
 /.vscode
+usb_payload/key.py
+
+# Build output for tests/
+tests/*/build/
+tests/*/*.elf
+tests/*/*.bin
+tests/*/*.map
+key_bruteforcer/bruteforcer
+key_bruteforcer/bruteforcer.exe
+key_bruteforcer/bruteforcer.zip

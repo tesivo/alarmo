@@ -1,0 +1,1 @@
+../../../usb_payload/source/startup_stm32h730xx.s
