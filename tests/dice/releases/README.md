@@ -1,9 +1,9 @@
 # Release del test "dice"
 
-Copie di `a.bin` versionate, per tenere traccia di cosa si è provato
-sull'Alarmo reale. **Il file va sempre rinominato in `a.bin` prima di
-copiarlo sul dispositivo** (il 2ndloader Nintendo esegue solo un file
-con quel nome esatto, non è configurabile).
+Una cartella per versione, ognuna con dentro `a.bin` già pronto —
+nessuna rinomina da fare, basta copiare il file dentro alla cartella
+della versione che vuoi provare sul drive USB dell'Alarmo insieme a
+`MarkFile`.
 
 - **v2** — prima versione funzionante. Corregge `LCD_DrawRect(x, y, w, h, ...)`:
   prende origine + larghezza/altezza, non le coordinate dell'angolo
